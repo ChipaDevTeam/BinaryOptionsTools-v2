@@ -33,7 +33,7 @@ tokio = { workspace = true, features = [
 ] }
 tokio-tungstenite = { workspace = true }
 url = { workspace = true }
-rustls = { version = "0.23.46", default-features = false, features = ["ring", "std"] }
+rustls = { version = "0.23.48", default-features = false, features = ["ring", "std"] }
 rustls-native-certs = "0.8.5"
 webpki-roots = "1"
 tracing = { workspace = true }

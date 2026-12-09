@@ -35,7 +35,7 @@ regex = { workspace = true }
 async-stream = "0.3.6"
 async-trait = { workspace = true }
 rust_decimal = { workspace = true }
-pyo3-stub-gen = { version = "0.23.2", optional = true }
+pyo3-stub-gen = { version = "0.23.3", optional = true }
 pyaio = "0.1.0"
 
 [package.metadata.cargo-machete]
@@ -43,7 +43,7 @@ pyaio = "0.1.0"
 ignored = ["pyo3-stub-gen"]
 
 [build-dependencies]
-pyo3-stub-gen = { version = "0.23.2", optional = true }
+pyo3-stub-gen = { version = "0.23.3", optional = true }
 
 [features]
 default = []

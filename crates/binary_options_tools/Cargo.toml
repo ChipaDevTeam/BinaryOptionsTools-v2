@@ -40,7 +40,7 @@ rust_decimal_macros = { workspace = true }
 ryu = "1.0"
 thiserror = { workspace = true }
 http = { workspace = true }
- rustls = { version = "0.23.46", default-features = false, features = ["ring"] }
+ rustls = { version = "0.23.48", default-features = false, features = ["ring"] }
  rustls-native-certs = "0.8.5"
  webpki-roots = "1"
  php_serde = "0.6.0"

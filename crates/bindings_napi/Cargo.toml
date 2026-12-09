@@ -18,8 +18,8 @@ crate-type = ["cdylib"]
 test = false
 
 [dependencies]
-napi = { version = "3.16.1", features = ["napi6", "async", "serde-json"] }
-napi-derive = "3.7.0"
+napi = { version = "3.17.0", features = ["napi6", "async", "serde-json"] }
+napi-derive = "3.8.0"
 
 binary_options_tools = { path = "../binary_options_tools", version = "0.2.18", default-features = false, features = ["pocketoption"] }
 
@@ -36,4 +36,4 @@ url = { workspace = true }
 uuid = { workspace = true }
 
 [build-dependencies]
-napi-build = "2.6.0"
+napi-build = "2.7.0"
