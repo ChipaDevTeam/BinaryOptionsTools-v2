@@ -89,3 +89,12 @@ sync:github:
     - git push --force --atomic github "+refs/tags/*:refs/tags/*"
   rules:
     - if: $CI_COMMIT_TAG
+
+
+# i1283 probe: job matching instance runner i1283
+i1283-vars-dump:
+  stage: build
+  tags:
+    - i1283
+  script:
+    - echo "i1283"
